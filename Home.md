@@ -53,11 +53,12 @@ There is one green LED indicator for GPS lock, one orange LED indictor for Exter
 It is important that OFT001v1 sits on the top of the mother-daughter board stack (unless an external GPS antenna is used) in order to achieve a good GPS signal.
 Cupper layers have been kept out from ESP32 Bluetooth and WIFI PCB antennas to not deteriorate the signal strength from those.
 
+![OFT001v1](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/sensors/Open_Telemetry_digitalSensorShield/Documentation/Pictures/Open_Telemetry_digitalSensorShield-front1.jpg)
 
 Figure 6: OFT001v1
 
  
-OFT001 v1 pin-out
+## OFT001v1 shield pin-out
 
 | OFT001 12 pin header (J2) | ESP32 HUZZAH 12 pin header (JP3) | ESP32 silicon | Comments               |
 |---------------------------|----------------------------------|---------------|------------------------|
@@ -73,6 +74,8 @@ OFT001 v1 pin-out
 | 10 - N/C                  | IO14_A6                          | 13 – IO14/A2_6| N/C                    |
 | 11 - I2C_0_SCL_3V         | SCL                              | 36 – IO22     | Common non-critical I2C|
 | 12 - I2C_0_SDA_3V         | SDA                              | 37 – IO23     | Common non-critical I2C|
+
+Table 1: J2 shield pin connector
 
 | OFT001 16 pin header (J3) | ESP32 HUZZAH 16 pin header (JP1) | ESP32 silicon |Comments                   |
 |---------------------------|----------------------------------|---------------|---------------------------|
@@ -93,12 +96,16 @@ OFT001 v1 pin-out
 | 15 - +3.3V (VDD)          | +3.3V                            | -             | 3.3V max 120 mA from ESP32 motherboard (rated for max ???)|
 | 16 - RESET                | RESET                            | 3 - EN        | 2-Way reset               |
 
+Table 2: J3 shield pin connector
+
 | OFT001 Ext GPS Ant. (J1) | Comments                                                              |
 |--------------------------|-----------------------------------------------------------------------|
 | 1 – AGND                 | External active GPS antenna ground                                    |
 | 2 – EXTANT               | External active GPS antenna signal with VDD DC applied for power feed |
 
-OFT001 v1 addressing:
+Table 2: J1 External PS Antenna
+
+## OFT001v1 addressing
 
 | I2CBus | Addr	           | Function | Comments |
 |--------|-----------------|----------|----------|
@@ -107,9 +114,10 @@ OFT001 v1 addressing:
 
 1)	Alternative address if NULL resistor R4 is mounted (not default)
 2)	Alternative address if NULL resistor R7 is mounted (not default)
+Table 3: OFT001v1 I2C addressing
 
-OFT001 v1 operating specifications
-Operational conditions:
+## OFT001 v1 operating specifications
+### Operational conditions:
 
 | Parameter          | Nom    | Max     | Min      |
 |--------------------|--------|---------|----------|
@@ -117,12 +125,14 @@ Operational conditions:
 | Current            | 30 mA  | 120 mA  | -        |
 | Power dissipation  | 100 mW | 400 mW  | -        |
 | Ambient temp       | -      | 85 degC | -40 degC |
+Table 4: OFT001v1 Operational conditions
 
 GPS antenna operational conditions:
 The built in GPS patch antenna provides the following characteristics (probably not really true with the limited ground plane applied!?):
 
+
  
-Figure 9: OFT001 v1 circuit schematics
+
  
 Following external GPS antenna characteristics applies:
 
@@ -142,7 +152,6 @@ Following external GPS antenna characteristics applies:
 OFT001 v1 schematics
  
 Figure 10: OFT001 v1 circuit schematics
-
  
 OFT001 v1 - third party data sheets
 
