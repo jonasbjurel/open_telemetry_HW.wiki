@@ -19,28 +19,28 @@ The OFT modules can also be placed in the module bay of the transmitter to enric
  
 ![OpenFly Telemetry basic idea](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/documentation/SystemOverview.JPG)
 
-Figure 1: OpenFly Telemetry basic idea
+**Figure 1:** OpenFly Telemetry basic idea
 
 # OpenFly Telemetry (OFT) system description
 OFT has two basic components: the Ada fruit ESP32 Huzzah feather processor board and the OFT system board. The ESP32 processor board obviously holds the software and algorithms for telemetry and navigation. The system board interfaces with the radio receiver and its telemetry and servo busses. The system is modular, and you can compose your choice of capabilities by stacking various OFT sensor boards on top of each other.
 
 ![OpenFly Telemetry system view](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/documentation/ComponentOverview.JPG)
 
-Figure 2: OpenFly Telemetry system view
+**Figure 2:** OpenFly Telemetry system view
 
 OFT is based out of the Ada fruit ESP32 Huzzah feather processor board. This board hosts an ESP32 processor with two 32-bit general processor cores, 2 float processors and one ultra-low-power co-processor from Espressif (https://www.espressif.com/). Furthermore, the ESP32 board provides wireless connectivity through Bluetooth and WIFI as well as ensuring continuous power supply through an optional 2S designated LIPO, which could temporarily feed the servos and the receiver- should the main supply drain.
 The ESP32 mother board connects to several telemetry acquisition boards in mother-daughter board/shield configurations.
 
 ![Ada fruit ESP32 Huzzah feather board](https://cdn-shop.adafruit.com/1200x900/3405-06.jpg)
 
-Figure 3: Ada fruit ESP32 Huzzah feather board
+**Figure 3:** Ada fruit ESP32 Huzzah feather board
 
 For the on-board use cases (as opposed to the TX bay use case), the bottom most shield in the stack holds the OFT System board. The system board has an FPGA that connects to the radio receiver through the S.PORT for telemetry data, and the SBUS for servo output. The FPGA will allow the ESP32 processor to mix in servo corrections from the processor, transmitting upstream telemetry data, as well as receiving upstream telemetry and servo information from the transmitter. 
 The system board interconnects with the radio control receiver through its S.PORT and SBUS.
 
 ![Frsky XR4](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/sensors/Open_Telemetry_digitalSensorShield/Documentation/Pictures/XR4.JPG)
 
-Figure 4: Frsky XR4 2.4 GHz MIMO CDMA receiver with S.PORT- (telemetry) and SBUS (Servos) connections
+**Figure 4:** Frsky XR4 2.4 GHz MIMO CDMA receiver with S.PORT- (telemetry) and SBUS (Servos) connections
 
 # OpenFly Telemetry resources
 ## OpenFly Telemetry repositories
@@ -64,7 +64,7 @@ The OFT001v1 Inertial navigation board captures navigational data, such as GPS p
 
 ![OFT001v1 Inertial navigation card overview](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/sensors/Open_Telemetry_digitalSensorShield/Documentation/Pictures/digitalSensorShieldOverview.JPG)
  
-Figure 5: OFT001v1 Inertial navigation card overview
+**Figure 5:** OFT001v1 Inertial navigation card overview
 
 The OFT001v1 card has an L80-M39 GPS with a built-in patch antenna, and an optional connector for an external 50 Ohm active antenna; an MP-9250 3D axis Accelerometer, Gyroscope and Magnetometer; and a BMP280 Barometric pressure- humidity- and temperature sensor. The communication with these sensors have been segmented so that the MPU runs on its own high speed I2C channel, allowing fast updates, Kalman filtering-, integration- and Quaternion calculation cycles by the CPU (and possibly later offloaded by the OFT System card FPGA); the BMP280 is less latency critical, and shares an I2C channel with potentially other devices in the stack; while the GPS communication happens over an RS232 serial channel using extensions of the NMEA protocol.
 
@@ -75,7 +75,7 @@ Cupper layers have been kept out from ESP32 Bluetooth and WIFI PCB antennas to n
 
 ![OFT001v1](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/sensors/Open_Telemetry_digitalSensorShield/Documentation/Pictures/Open_Telemetry_digitalSensorShield-front1.jpg)
 
-Figure 6: OFT001v1
+**Figure 6:** OFT001v1
 
  
 ## OFT001v1 shield pin-out
@@ -95,7 +95,7 @@ Figure 6: OFT001v1
 | 11 - I2C_0_SCL_3V         | SCL                              | 36 – IO22     | Common non-critical I2C|
 | 12 - I2C_0_SDA_3V         | SDA                              | 37 – IO23     | Common non-critical I2C|
 
-Table 1: J2 shield pin connector
+**Table 1:** J2 shield pin connector
 
 
 | OFT001 16 pin header (J3) | ESP32 HUZZAH 16 pin header (JP1) | ESP32 silicon |Comments                   |
@@ -117,7 +117,7 @@ Table 1: J2 shield pin connector
 | 15 - +3.3V (VDD)          | +3.3V                            | -             | 3.3V max 120 mA from ESP32 motherboard (rated for max ???)|
 | 16 - RESET                | RESET                            | 3 - EN        | 2-Way reset               |
 
-Table 2: J3 shield pin connector
+**Table 2:** J3 shield pin connector
 
 
 | OFT001 Ext GPS Ant. (J1) | Comments                                                              |
@@ -125,7 +125,7 @@ Table 2: J3 shield pin connector
 | 1 – AGND                 | External active GPS antenna ground                                    |
 | 2 – EXTANT               | External active GPS antenna signal with VDD DC applied for power feed |
 
-Table 2: J1 External PS Antenna
+**Table 3:** J1 External PS Antenna
 
 
 ## OFT001v1 addressing
@@ -137,7 +137,7 @@ Table 2: J1 External PS Antenna
 
 1)	Alternative address if NULL resistor R4 is mounted (not default)
 2)	Alternative address if NULL resistor R7 is mounted (not default)
-Table 3: OFT001v1 I2C addressing
+**Table 4:** OFT001v1 I2C addressing
 
 
 ## OFT001 v1 operating specifications
@@ -150,7 +150,7 @@ Table 3: OFT001v1 I2C addressing
 | Power dissipation  | 100 mW | 400 mW  | -        |
 | Ambient temp       | -      | 85 degC | -40 degC |
 
-Table 4: OFT001v1 Operational conditions
+**Table 5:** OFT001v1 Operational conditions
 
 ### GPS antenna operational conditions:
 The built in GPS patch antenna provides the following characteristics:
@@ -159,7 +159,7 @@ The built in GPS patch antenna provides the following characteristics:
  
 
  
-Figure 7: OFT001v1 Built in L80-M39 path GPS antenna characteristics
+**Figure 7:** OFT001v1 Built in L80-M39 path GPS antenna characteristics
 
 External GPS antenna operational requirements:
 
@@ -176,13 +176,13 @@ External GPS antenna operational requirements:
 | Gain (embedded LNA): | 20dB (Typ.)    |
 | Total gain:          | >18dBi (Typ.)  |
 
-Table 5: OFT001v1 External operational conditions
+**Table 6:** OFT001v1 External operational conditions
 
 ## OFT001v1 schematics
 
 ![OFT001v1 schematics](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/sensors/Open_Telemetry_digitalSensorShield/Documentation/Pictures/Schematics.JPG)
  
-Figure 8: OFT001v1 schematics
+**Figure 8:** OFT001v1 schematics
 
 ## OFT001v1 - third party data sheets
 
