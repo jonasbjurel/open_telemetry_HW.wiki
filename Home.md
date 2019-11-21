@@ -42,16 +42,19 @@ Figure 4: Frsky XR4 2.4 GHz MIMO CDMA receiver with S.PORT- (telemetry) and SBUS
 # OpenFly Telemetry resources
 ## OpenFly Telemetry repositories
 [OpenFly Telemetry main applications repository](https://github.com/jonasbjurel/open_telemetry)
-
 This repository provides the application software repository for the OpenFly Telemetry project
 
 [OpenFly Telemetry hardware repository](https://github.com/jonasbjurel/open_telemetry_HW)
-
 The repository for this project - providing HW blue-prints and designs for OpenFly Telemetry 
 
-## Dependencies
+##  OpenFly Telemetry Dependencies
+[ESP32 Arduino](https://github.com/espressif/arduino-esp32)
+The Arduino port of Espressif ESP32
 
+[ESP32 FreeRTOS port documentation](https://docs.espressif.com/projects/esp-idf/en/latest/api-reference/system/freertos.html) FreeRTOS APIs and methods available for ESP32
 
+[High availability- and embedded system FreeRTOS  shim layer](https://github.com/jonasbjurel/coreNoStopRTOS)
+Used for process monitoring, system buses arbitration etc.
 
 # The OFT001 v1 Inertial navigation board 
 The OFT001 v1 Inertial navigation board captures navigational data, such as GPS positioning, 3D acceleration data, 3D Gyroscopic data, 3D Magnetic data, Barometric pressure, Temperature and Humidity. Those data are provided to the ESP32 processor card (and any other shield cards) through I2C and RS232. The data will be filtered, processed and transferred by the ESP32 card and the OFT System card FPGA. It is still to be seen if we can/will implement a high-performance Inertial navigation fuse fixed point Kalman filter in the FPGA, or if it is better done in SW?
