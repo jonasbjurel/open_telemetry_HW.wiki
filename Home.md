@@ -171,9 +171,9 @@ Following external GPS antenna characteristics applies:
 
 Table 5: OFT001v1 External operational conditions
 
-##OFT001v1 schematics
+## OFT001v1 schematics
 
-![ OFT001v1 schematics](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/sensors/Open_Telemetry_digitalSensorShield/Documentation/Pictures/Schematics.JPG)
+![OFT001v1 schematics](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/sensors/Open_Telemetry_digitalSensorShield/Documentation/Pictures/Schematics.JPG)
  
 Figure 8: OFT001v1 schematics
 
