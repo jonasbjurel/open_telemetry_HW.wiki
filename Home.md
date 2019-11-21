@@ -177,7 +177,7 @@ Table 5: OFT001v1 External operational conditions
  
 Figure 8: OFT001v1 schematics
 
-##OFT001v1 - third party data sheets
+## OFT001v1 - third party data sheets
 
 [L80-M39 GPS receiver](http://docs-emea.rs-online.com/webdocs/147d/0900766b8147dbf2.pdf)
 
