@@ -129,7 +129,6 @@ Cupper layers have been kept out from ESP32 Bluetooth and WIFI PCB antennas to n
 
 **Table 3:** J1 External PS Antenna
 
-
 ## OFT001v1 addressing
 
 | I2CBus | Addr	           | Function | Comments |
@@ -159,7 +158,7 @@ Cupper layers have been kept out from ESP32 Bluetooth and WIFI PCB antennas to n
 The built in GPS patch antenna provides the following characteristics:
 
 ![GPS antenna characteristics](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/sensors/Open_Telemetry_digitalSensorShield/Documentation/Pictures/L80PatchAntennaCharacteristics.JPG)
- 
+
 **Figure 7:** OFT001v1 Built in L80-M39 path GPS antenna characteristics
 
 External GPS antenna operational requirements:
