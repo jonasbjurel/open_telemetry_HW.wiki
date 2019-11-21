@@ -68,45 +68,51 @@ OFT001 v1 pin-out
 | 11 - I2C_0_SCL_3V         | SCL                              | 36 – IO22     | Common non-critical I2C|
 | 12 - I2C_0_SDA_3V         | SDA                              | 37 – IO23     | Common non-critical I2C|
 
-OFT001 16 pin header (J3)	ESP32 HUZZAH 16 pin header (JP1)	ESP32 silicon	Comments
-1 – INT_0	IO21	33 - IO21	Interrupt from MPU9250
-2 - I2C_1_SDA_3V	IO17	28 - IO17	Critical MPU I2C
-3 - I2C_1_SCL_3V	IO16	27 - IO16	Critical MPU I2C
-4 - N/C	MISO	31 - IO19	N/C
-5 - N/C	MOSI	30 - IO18	N/C
-6 - N/C	SCK	29 - IO5	N/C
-7 - CALIB	A5_IO4	26 - IO4/A2_2	System calibration button
-8 - UART_1_CLIENT_RXD	A4_IO36	4 - IO36/A1_0	L8-M39 GPS UART (NMEA)
-9 - UART_1_CLIENT_TXD	A3_I39	5 – IO39/A1_3	L8-M39 GPS UART (NMEA)
-10 – N/C	A2_I34	6 – I34/A1_6	N/C
-11 – N/C	A1_DAC1	10 – IO25/DAC1/A2_8	N/C
-12 – N/C	A0_DAC2	11 – IO26/DAC2/A2_9	N/C
-13 - GND	GND	-	GND from ESP32 motherboard
-14 – N/C	N/C	-	N/C
-15 - +3.3V (VDD)	+3.3V	-	3.3V max 120 mA from ESP32 motherboard (rated for max ???)
-16 - RESET	RESET	3 - EN	2-Way reset
+| OFT001 16 pin header (J3) | ESP32 HUZZAH 16 pin header (JP1) | ESP32 silicon |Comments  |
+|---------------------------|----------------------------------|---------------|----------|
+| 1 – INT_0                 | IO21                             | 33 - IO21     | Interrupt from MPU9250 |
+| 2 - I2C_1_SDA_3V          | IO17                             | 28 - IO17     | Critical MPU I2C       |
+| 3 - I2C_1_SCL_3V          | IO16                             | 27 - IO16     | Critical MPU I2C       |
+| 4 - N/C                   | MISO                             | 31 - IO19     | N/C                    |
+| 5 - N/C                   | MOSI                             | 30 - IO18     | N/C                    |
+| 6 - N/C                   | SCK                              | 29 - IO5      | N/C                    |
+| 7 - CALIB                 | A5_IO4                           | 26 - IO4/A2_2 | System calibration button |
+| 8 - UART_1_CLIENT_RXD     | A4_IO36                          | 4 - IO36/A1_0 | L8-M39 GPS UART (NMEA) |
+| 9 - UART_1_CLIENT_TXD     | A3_I39                           | 5 – IO39/A1_3 | L8-M39 GPS UART (NMEA) |
+| 10 – N/C                  | A2_I34                           | 6 – I34/A1_6  | N/C                    |
+| 11 – N/C                  | A1_DAC1                          | 10 – IO25/DAC1/A2_8| N/C               |
+| 12 – N/C                  | A0_DAC2                          | 11 – IO26/DAC2/A2_9| N/C               |
+| 13 - GND                  | GND                              | -	       | GND from ESP32 motherboard|
+| 14 – N/C                  | N/C                              | -             | N/C                    |
+| 15 - +3.3V (VDD)          | +3.3V                            | -             | 3.3V max 120 mA from ESP32 motherboard (rated for max ???)|
+| 16 - RESET                | RESET                            | 3 - EN        | 2-Way reset            |
 
-OFT001 Ext GPS Ant. (J1)	Comments
-1 – AGND	External active GPS antenna ground with VDD DC applied for power feed
-2 – EXTANT	External active GPS antenna signal with +
+| OFT001 Ext GPS Ant. (J1) | Comments |
+|--------------------------|-----------------------------------------------------------------------|
+| 1 – AGND                 | External active GPS antenna ground                                    |
+| 2 – EXTANT               | External active GPS antenna signal with VDD DC applied for power feed |
 
- 
-OFT001 v1 addressing
-I2CBus	Addr	Function	Comments
-0	0x77 (0x761)	BME280	
-1	0x68 (0x692)	MPU9250	
+OFT001 v1 addressing:
+| I2CBus | Addr	           | Function | Comments |
+|--------|-----------------|----------|----------|
+| 0	 | 0x77(0x761) (1) | BME280   | -        |	
+| 1      | 0x68(0x692) (2) | MPU9250  | -        |
+
 1)	Alternative address if NULL resistor R4 is mounted (not default)
 2)	Alternative address if NULL resistor R7 is mounted (not default)
+
 OFT001 v1 operating specifications
 Operational conditions:
-Parameter	Nom	Max	Min
-Voltage	3.3 V	3.6 V	3.0 V
-Current	30 mA +	120 mA +	-
-Power dissipation	100 mW	400 mW	-
-Ambient temp	-	85 degC	-40 degC
+| Parameter | Nom    | Max    | Min     |          |
+|-----------|--------|--------|---------|----------|
+| Voltage            | 3.3 V  | 3.6 V   | 3.0 V    |
+| Current            | 30 mA  | 120 mA  | -        |
+| Power dissipation  | 100 mW | 400 mW  | -        |
+| Ambient temp       | -      | 85 degC | -40 degC |
 
 GPS antenna operational conditions:
 The built in GPS patch antenna provides the following characteristics (probably not really true with the limited ground plane applied!?):
+
  
 Figure 9: OFT001 v1 circuit schematics
  
