@@ -34,26 +34,28 @@ Figure 3: Ada fruit ESP32 Huzzah feather board
 
 For the on-board use cases (as opposed to the TX bay use case), the bottom most shield in the stack holds the OFT System board. The system board has an FPGA that connects to the radio receiver through the S.PORT for telemetry data, and the SBUS for servo output. The FPGA will allow the ESP32 processor to mix in servo corrections from the processor, transmitting upstream telemetry data, as well as receiving upstream telemetry and servo information from the transmitter. 
 The system board interconnects with the radio control receiver through its S.PORT and SBUS.
-  
+
+![Frsky XR4](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/sensors/Open_Telemetry_digitalSensorShield/Documentation/Pictures/XR4.JPG)
+
 Figure 4: Frsky XR4 2.4 GHz MIMO CDMA receiver with S.PORT- (telemetry) and SBUS (Servos) connections
 
- 
-The OFT001 v1 Inertial navigation board 
+# The OFT001 v1 Inertial navigation board 
 The OFT001 v1 Inertial navigation board captures navigational data, such as GPS positioning, 3D acceleration data, 3D Gyroscopic data, 3D Magnetic data, Barometric pressure, Temperature and Humidity. Those data are provided to the ESP32 processor card (and any other shield cards) through I2C and RS232. The data will be filtered, processed and transferred by the ESP32 card and the OFT System card FPGA. It is still to be seen if we can/will implement a high-performance Inertial navigation fuse fixed point Kalman filter in the FPGA, or if it is better done in SW?
+
+![OFT001 v1 Inertial navigation card overview](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/sensors/Open_Telemetry_digitalSensorShield/Documentation/Pictures/digitalSensorShieldOverview.JPG)
  
 Figure 5: OFT001 v1 Inertial navigation card overview
-The OFT001 v1 card has an L80-M39 GPS with a built-in patch antenna, and an optional connector for an external 50 Ohm active antenna; an MP-9250 3D axis Accelerometer, Gyroscope and Magnetometer; and a BMP280 Barometric pressure- humidity- and temperature sensor. The communication with these sensors have been segmented so that the MPU runs on its own high speed I2C channel, allowing fast updates and integration cycles by the CPU (and possibly by the OFT System card FPGA); the BMP280 is less latency critical, and shares an I2C channel with potential other devices in the stack; while the GPS communication happens over an RS232 serial channel using the NMEA protocol.
+
+The OFT001 v1 card has an L80-M39 GPS with a built-in patch antenna, and an optional connector for an external 50 Ohm active antenna; an MP-9250 3D axis Accelerometer, Gyroscope and Magnetometer; and a BMP280 Barometric pressure- humidity- and temperature sensor. The communication with these sensors have been segmented so that the MPU runs on its own high speed I2C channel, allowing fast updates, Kalman filtering-, integration- and Quaternion calculation cycles by the CPU (and possibly later offloaded by the OFT System card FPGA); the BMP280 is less latency critical, and shares an I2C channel with potentially other devices in the stack; while the GPS communication happens over an RS232 serial channel using extensions of the NMEA protocol.
+
 There is one green LED indicator for GPS lock, one orange LED indictor for External GPS antenna use, and an RGB LED for generic system status indication driven from the ESP32 CPU board. There are also two push buttons: one which is connected to the overall system reset, and another multi-purpose push button intended for system calibration activities.
-It is important that OFT001 v1 sits on the top of the mother-daughter board stack (unless an external GPS antenna is used) to achieve a good GPS signal.
+
+It is important that OFT001v1 sits on the top of the mother-daughter board stack (unless an external GPS antenna is used) in order to achieve a good GPS signal.
 Cupper layers have been kept out from ESP32 Bluetooth and WIFI PCB antennas to not deteriorate the signal strength from those.
 
- 
-Figure 6: OFT001 v1 3D simulation – Front to the right
 
- 
-Figure 7: OFT001 v1 3D simulation – Front to the upper left
- 
-Figure 8: OFT001 v1 3D simulation – Back view
+Figure 6: OFT001v1
+
  
 OFT001 v1 pin-out
 
