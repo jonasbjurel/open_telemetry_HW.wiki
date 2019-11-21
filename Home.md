@@ -4,28 +4,32 @@
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/16/CC-BY_icon.svg)
 
-Licenses:
+**Licenses:**
 The official OpenFly Telemetry project(s) are all open source. The licensing may vary from GPL 2, GPL 3, Apache, or Creative Commons. As with most hardware projects – such as OFT001 v1 comes with the Creative Commons - CC BY 2.0 license.
 
-Disclaimers:
+**Disclaimers:**
 The use of any HW, SW or instructions from the OpenFly Telemetry open source project, or any references to other art - is at your own risk. No warranties, or legal obligations shall be assumed from the creators – in any way. Flying model planes, drones or other remotely controlled vehicles always impose danger to the surroundings – make all necessary precautions to make sure that no one is in danger even in case the control of your model is lost for whatever reason.
 
 # OpenFly Telemetry overview
 OpenFly Telemetry is an open source project aiming to provide telemetry and navigation capabilities for model airplanes and drones through open source hardware and software. It uses various on-board sensor capabilities such as GPS, Accelerometers, Gyroscopes, Magnetometers, Pitot tubes, temperature sensors, battery voltage and current sensors, RPM sensors, etc. to provide the operator or algorithms with data for manual or automated corrective actions. The algorithms are some time autonomous and resides in the model, are sometimes on ground with the receiver or nearby connected devices or are sometimes even in distant clouds.
-The OFT modules can also be placed in the module base of the transmitter to enrich the transmitter awareness, e.g. Position, direction and additional communication capabilities such as Bluetooth and WIFI.
+The OFT modules can also be placed in the module bay of the transmitter to enrich the transmitter awareness, e.g. Position, direction and additional communication capabilities such as Bluetooth and WIFI conectivity.
  
+![OpenFly Telemetry basic idea](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/documentation/SystemOverview.JPG)
+
 Figure 1: OpenFly Telemetry basic idea
 
+# OpenFly Telemetry (OFT) system description
+OFT has two basic components: the Ada fruit ESP32 Huzzah feather processor board and the OFT system board. The ESP32 processor board obviously holds the software and algorithms for telemetry and navigation. The system board interfaces with the radio receiver and its telemetry and servo busses. The system is modular, and you can compose your choice of capabilities by stacking various OFT sensor boards on top of each other.
 
- 
-OpenFly Telemetry (OFT) system description
-OFT has two basic components: the Ada fruit ESP32 Huzzah feather processor board and the OFT system board. The ESP32 processor board obviously holds the software and algorithms for telemetry and navigation. The system board interfaces with the radio receiver and its telemetry and servo busses. The system is modular, and you can compose your choice of capabilities by stacking various OFT boards on top of each other.
- 
+![OpenFly Telemetry system view](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/documentation/ComponentOverview.JPG)
+
 Figure 2: OpenFly Telemetry system view
 
 OFT is based out of the Ada fruit ESP32 Huzzah feather processor board. This board hosts an ESP32 processor with two 32-bit general processor cores, 2 float processors and one ultra-low-power co-processor from Espressif (https://www.espressif.com/). Furthermore, the ESP32 board provides wireless connectivity through Bluetooth and WIFI as well as ensuring continuous power supply through an optional 2S designated LIPO, which could temporarily feed the servos and the receiver- should the main supply drain.
-The ESP32 mother board connects to several telemetry acquisition boards in mother-daughter board/shield configurations. 
- 
+The ESP32 mother board connects to several telemetry acquisition boards in mother-daughter board/shield configurations.
+
+![Ada fruit ESP32 Huzzah feather board](https://cdn-shop.adafruit.com/1200x900/3405-06.jpg)
+
 Figure 3: Ada fruit ESP32 Huzzah feather board
 
 For the on-board use cases (as opposed to the TX bay use case), the bottom most shield in the stack holds the OFT System board. The system board has an FPGA that connects to the radio receiver through the S.PORT for telemetry data, and the SBUS for servo output. The FPGA will allow the ESP32 processor to mix in servo corrections from the processor, transmitting upstream telemetry data, as well as receiving upstream telemetry and servo information from the transmitter. 
@@ -53,39 +57,39 @@ Figure 8: OFT001 v1 3D simulation – Back view
  
 OFT001 v1 pin-out
 
-| OFT001 12 pin header (J2) | ESP32 HUZZAH 12 pin header (JP3) | ESP32 silicon | Comments |
-|---------------------------|----------------------------------|---------------|----------|
-| 1 - N/C                   | VBAT                             | -             | N/C      |
-| 2 - N/C                   | EN                               | -             | N/C      |
-| 3 - N/C                   | VBUS                             | -             | N/C      |
-| 4 – RED LED               | IO13_A12                         | 13 - IO13/A2_6| Red system status led|
-| 5 – BLUE LED              | IO12_A11                         | 14 – IO12/A2_5| Blue system status led|
+| OFT001 12 pin header (J2) | ESP32 HUZZAH 12 pin header (JP3) | ESP32 silicon | Comments               |
+|---------------------------|----------------------------------|---------------|------------------------|
+| 1 - N/C                   | VBAT                             | -             | N/C                    |
+| 2 - N/C                   | EN                               | -             | N/C                    |
+| 3 - N/C                   | VBUS                             | -             | N/C                    |
+| 4 – RED LED               | IO13_A12                         | 13 - IO13/A2_6| Red system status led  |
+| 5 – BLUE LED              | IO12_A11                         | 14 – IO12/A2_5| Blue system status led |
 | 6 – GREEN LED             | IO27_A10                         | 12 – IO27/A2_7| Green system status led|
-| 7 - N/C                   | IO33_A9                          | 9 - IO33/A1_5 | N/C      |
-| 8 - N/C                   | IO15_A8                          | 23 – IO15/A2_3| N/C      |
-| 9 - N/C                   | IO32_A7                          | 8 – IO32/A1_4 | N/C      |
-| 10 - N/C                  | IO14_A6                          | 13 – IO14/A2_6| N/C      |
+| 7 - N/C                   | IO33_A9                          | 9 - IO33/A1_5 | N/C                    |
+| 8 - N/C                   | IO15_A8                          | 23 – IO15/A2_3| N/C                    |
+| 9 - N/C                   | IO32_A7                          | 8 – IO32/A1_4 | N/C                    |
+| 10 - N/C                  | IO14_A6                          | 13 – IO14/A2_6| N/C                    |
 | 11 - I2C_0_SCL_3V         | SCL                              | 36 – IO22     | Common non-critical I2C|
 | 12 - I2C_0_SDA_3V         | SDA                              | 37 – IO23     | Common non-critical I2C|
 
-| OFT001 16 pin header (J3) | ESP32 HUZZAH 16 pin header (JP1) | ESP32 silicon |Comments  |
-|---------------------------|----------------------------------|---------------|----------|
-| 1 – INT_0                 | IO21                             | 33 - IO21     | Interrupt from MPU9250 |
-| 2 - I2C_1_SDA_3V          | IO17                             | 28 - IO17     | Critical MPU I2C       |
-| 3 - I2C_1_SCL_3V          | IO16                             | 27 - IO16     | Critical MPU I2C       |
-| 4 - N/C                   | MISO                             | 31 - IO19     | N/C                    |
-| 5 - N/C                   | MOSI                             | 30 - IO18     | N/C                    |
-| 6 - N/C                   | SCK                              | 29 - IO5      | N/C                    |
+| OFT001 16 pin header (J3) | ESP32 HUZZAH 16 pin header (JP1) | ESP32 silicon |Comments                   |
+|---------------------------|----------------------------------|---------------|---------------------------|
+| 1 – INT_0                 | IO21                             | 33 - IO21     | Interrupt from MPU9250    |
+| 2 - I2C_1_SDA_3V          | IO17                             | 28 - IO17     | Critical MPU I2C          |
+| 3 - I2C_1_SCL_3V          | IO16                             | 27 - IO16     | Critical MPU I2C          |
+| 4 - N/C                   | MISO                             | 31 - IO19     | N/C                       |
+| 5 - N/C                   | MOSI                             | 30 - IO18     | N/C                       |
+| 6 - N/C                   | SCK                              | 29 - IO5      | N/C                       |
 | 7 - CALIB                 | A5_IO4                           | 26 - IO4/A2_2 | System calibration button |
-| 8 - UART_1_CLIENT_RXD     | A4_IO36                          | 4 - IO36/A1_0 | L8-M39 GPS UART (NMEA) |
-| 9 - UART_1_CLIENT_TXD     | A3_I39                           | 5 – IO39/A1_3 | L8-M39 GPS UART (NMEA) |
-| 10 – N/C                  | A2_I34                           | 6 – I34/A1_6  | N/C                    |
-| 11 – N/C                  | A1_DAC1                          | 10 – IO25/DAC1/A2_8| N/C               |
-| 12 – N/C                  | A0_DAC2                          | 11 – IO26/DAC2/A2_9| N/C               |
+| 8 - UART_1_CLIENT_RXD     | A4_IO36                          | 4 - IO36/A1_0 | L8-M39 GPS UART (NMEA)    |
+| 9 - UART_1_CLIENT_TXD     | A3_I39                           | 5 – IO39/A1_3 | L8-M39 GPS UART (NMEA)    |
+| 10 – N/C                  | A2_I34                           | 6 – I34/A1_6  | N/C                       |
+| 11 – N/C                  | A1_DAC1                          | 10 – IO25/DAC1/A2_8| N/C                  |
+| 12 – N/C                  | A0_DAC2                          | 11 – IO26/DAC2/A2_9| N/C                  |
 | 13 - GND                  | GND                              | -	       | GND from ESP32 motherboard|
-| 14 – N/C                  | N/C                              | -             | N/C                    |
+| 14 – N/C                  | N/C                              | -             | N/C                       |
 | 15 - +3.3V (VDD)          | +3.3V                            | -             | 3.3V max 120 mA from ESP32 motherboard (rated for max ???)|
-| 16 - RESET                | RESET                            | 3 - EN        | 2-Way reset            |
+| 16 - RESET                | RESET                            | 3 - EN        | 2-Way reset               |
 
 | OFT001 Ext GPS Ant. (J1) | Comments                                                              |
 |--------------------------|-----------------------------------------------------------------------|
@@ -96,9 +100,7 @@ OFT001 v1 addressing:
 
 | I2CBus | Addr	           | Function | Comments |
 |--------|-----------------|----------|----------|
-| A      | B               | C        | D        |
-
-| 0	 | 0x77(0x761) (1) | BME280   | -        |	
+| 0	 | 0x77(0x761) (1) | BME280   | -        |
 | 1      | 0x68(0x692) (2) | MPU9250  | -        |
 
 1)	Alternative address if NULL resistor R4 is mounted (not default)
