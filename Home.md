@@ -6,7 +6,7 @@
 
 **Licenses:**
 
-The official OpenFly Telemetry project(s) are all open source. The licensing may vary from GPL 2, GPL 3, Apache, or Creative Commons. As with most hardware projects – such as OFT001 v1 comes with the Creative Commons - CC BY 2.0 license.
+The official OpenFly Telemetry project(s) are all open source. The licensing may vary from GPL 2, GPL 3, Apache, or Creative Commons. As with many other hardware projects – OpenFly Telemetry comes with the Creative Commons - CC BY 2.0 license.
 
 
 **Disclaimers:**
