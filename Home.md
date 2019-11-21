@@ -103,8 +103,9 @@ OFT001 v1 addressing:
 
 OFT001 v1 operating specifications
 Operational conditions:
-| Parameter | Nom    | Max    | Min     |          |
-|-----------|--------|--------|---------|----------|
+
+| Parameter          | Nom    | Max     | Min      |
+|--------------------|--------|---------|----------|
 | Voltage            | 3.3 V  | 3.6 V   | 3.0 V    |
 | Current            | 30 mA  | 120 mA  | -        |
 | Power dissipation  | 100 mW | 400 mW  | -        |
@@ -117,17 +118,19 @@ The built in GPS patch antenna provides the following characteristics (probably 
 Figure 9: OFT001 v1 circuit schematics
  
 Following external GPS antenna characteristics applies:
-Parameter	Value
-DC feed:	3.6V – 2.5V
-DC current:	<???
-Center frequency:	1575.42MHz
-Band width:	>5MHz
-VSWR:	<2 (Typ.)
-Polarization:	RHCP or Linear
-Noise figure:	<1.5dB
-Gain (antenna): 	>-2dBi
-Gain (embedded LNA):	20dB (Typ.)
-Total gain:	>18dBi (Typ.)
+
+| Parameter            | Value          |
+|----------------------|----------------|
+| DC feed:             | 3.6V – 2.5V    |
+| DC current (max):    | <???           |
+| Center frequency:    | 1575.42MHz     |
+| Band width:          | >5MHz          |
+| VSWR:                | <2 (Typ.)      |
+| Polarization:        | RHCP or Linear |
+| Noise figure:        | <1.5dB         |
+| Gain (antenna):      | >-2dBi         |
+| Gain (embedded LNA): | 20dB (Typ.)    |
+| Total gain:          | >18dBi (Typ.)  |
 
 OFT001 v1 schematics
  
@@ -135,7 +138,9 @@ Figure 10: OFT001 v1 circuit schematics
 
  
 OFT001 v1 - third party data sheets
-L80-M39 GPS receiver:
+
+[L80-M39 GPS receiver](http://docs-emea.rs-online.com/webdocs/147d/0900766b8147dbf2.pdf)
+
 http://docs-emea.rs-online.com/webdocs/147d/0900766b8147dbf2.pdf
 BME280 Barometric pressure sensor:
 https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BME280-DS002.pdf
