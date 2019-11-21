@@ -87,14 +87,17 @@ OFT001 v1 pin-out
 | 15 - +3.3V (VDD)          | +3.3V                            | -             | 3.3V max 120 mA from ESP32 motherboard (rated for max ???)|
 | 16 - RESET                | RESET                            | 3 - EN        | 2-Way reset            |
 
-| OFT001 Ext GPS Ant. (J1) | Comments |
+| OFT001 Ext GPS Ant. (J1) | Comments                                                              |
 |--------------------------|-----------------------------------------------------------------------|
 | 1 – AGND                 | External active GPS antenna ground                                    |
 | 2 – EXTANT               | External active GPS antenna signal with VDD DC applied for power feed |
 
 OFT001 v1 addressing:
+
 | I2CBus | Addr	           | Function | Comments |
 |--------|-----------------|----------|----------|
+| A      | B               | C        | D        |
+
 | 0	 | 0x77(0x761) (1) | BME280   | -        |	
 | 1      | 0x68(0x692) (2) | MPU9250  | -        |
 
