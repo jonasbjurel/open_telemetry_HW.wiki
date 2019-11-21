@@ -96,7 +96,8 @@ Cupper layers have been kept out from ESP32 Bluetooth and WIFI PCB antennas to n
 | 12 - I2C_0_SDA_3V         | SDA                              | 37 – IO23     | Common non-critical I2C|
 
 **Table 1:** J2 shield pin connector
-
+ 
+ 
 
 | OFT001 16 pin header (J3) | ESP32 HUZZAH 16 pin header (JP1) | ESP32 silicon |Comments                   |
 |---------------------------|----------------------------------|---------------|---------------------------|
@@ -118,7 +119,8 @@ Cupper layers have been kept out from ESP32 Bluetooth and WIFI PCB antennas to n
 | 16 - RESET                | RESET                            | 3 - EN        | 2-Way reset               |
 
 **Table 2:** J3 shield pin connector
-
+ 
+ 
 
 | OFT001 Ext GPS Ant. (J1) | Comments                                                              |
 |--------------------------|-----------------------------------------------------------------------|
@@ -137,6 +139,7 @@ Cupper layers have been kept out from ESP32 Bluetooth and WIFI PCB antennas to n
 
 1)	Alternative address if NULL resistor R4 is mounted (not default)
 2)	Alternative address if NULL resistor R7 is mounted (not default)
+
 **Table 4:** OFT001v1 I2C addressing
 
 
@@ -155,9 +158,7 @@ Cupper layers have been kept out from ESP32 Bluetooth and WIFI PCB antennas to n
 ### GPS antenna operational conditions:
 The built in GPS patch antenna provides the following characteristics:
 
-
- 
-
+![GPS antenna characteristics](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/sensors/Open_Telemetry_digitalSensorShield/Documentation/Pictures/L80PatchAntennaCharacteristics.JPG)
  
 **Figure 7:** OFT001v1 Built in L80-M39 path GPS antenna characteristics
 
