@@ -94,6 +94,7 @@ Figure 6: OFT001v1
 
 Table 1: J2 shield pin connector
 
+
 | OFT001 16 pin header (J3) | ESP32 HUZZAH 16 pin header (JP1) | ESP32 silicon |Comments                   |
 |---------------------------|----------------------------------|---------------|---------------------------|
 | 1 – INT_0                 | IO21                             | 33 - IO21     | Interrupt from MPU9250    |
@@ -115,12 +116,14 @@ Table 1: J2 shield pin connector
 
 Table 2: J3 shield pin connector
 
+
 | OFT001 Ext GPS Ant. (J1) | Comments                                                              |
 |--------------------------|-----------------------------------------------------------------------|
 | 1 – AGND                 | External active GPS antenna ground                                    |
 | 2 – EXTANT               | External active GPS antenna signal with VDD DC applied for power feed |
 
 Table 2: J1 External PS Antenna
+
 
 ## OFT001v1 addressing
 
@@ -132,6 +135,7 @@ Table 2: J1 External PS Antenna
 1)	Alternative address if NULL resistor R4 is mounted (not default)
 2)	Alternative address if NULL resistor R7 is mounted (not default)
 Table 3: OFT001v1 I2C addressing
+
 
 ## OFT001 v1 operating specifications
 ### Operational conditions:
