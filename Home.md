@@ -169,22 +169,18 @@ Following external GPS antenna characteristics applies:
 | Gain (embedded LNA): | 20dB (Typ.)    |
 | Total gain:          | >18dBi (Typ.)  |
 
-OFT001 v1 schematics
+Table 5: OFT001v1 External operational conditions
+
+##OFT001v1 schematics
+
+![ OFT001v1 schematics](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/sensors/Open_Telemetry_digitalSensorShield/Documentation/Pictures/Schematics.JPG)
  
-Figure 10: OFT001 v1 circuit schematics
- 
-OFT001 v1 - third party data sheets
+Figure 8: OFT001v1 schematics
+
+##OFT001v1 - third party data sheets
 
 [L80-M39 GPS receiver](http://docs-emea.rs-online.com/webdocs/147d/0900766b8147dbf2.pdf)
 
-http://docs-emea.rs-online.com/webdocs/147d/0900766b8147dbf2.pdf
-BME280 Barometric pressure sensor:
-https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BME280-DS002.pdf
-MPU9250 9-Axis Accelerometer, Gyroscope and Magenetometer:
-http://43zrtwysvxb2gf29r5o0athu-wpengine.netdna-ssl.com/wp-content/uploads/2015/02/PS-MPU-9250A-01-v1.1.pdf
-TRI-color system status LED:
-https://docs.broadcom.com/docs/AV02-4194EN
-GPS status LEDs:
-https://docs-emea.rs-online.com/webdocs/156b/0900766b8156b2c9.pdf
- 
+[BME280 Barometric pressure sensor](https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BME280-DS002.pdf)
 
+[MPU9250 9-Axis Accelerometer, Gyroscope and Magenetometer](http://43zrtwysvxb2gf29r5o0athu-wpengine.netdna-ssl.com/wp-content/uploads/2015/02/PS-MPU-9250A-01-v1.1.pdf)
