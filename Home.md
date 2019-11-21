@@ -39,6 +39,20 @@ The system board interconnects with the radio control receiver through its S.POR
 
 Figure 4: Frsky XR4 2.4 GHz MIMO CDMA receiver with S.PORT- (telemetry) and SBUS (Servos) connections
 
+# OpenFly Telemetry resources
+## OpenFly Telemetry repositories
+[OpenFly Telemetry main applications repository](https://github.com/jonasbjurel/open_telemetry)
+
+This repository provides the application software repository for the OpenFly Telemetry project
+
+[OpenFly Telemetry hardware repository](https://github.com/jonasbjurel/open_telemetry_HW)
+
+The repository for this project - providing HW blue-prints and designs for OpenFly Telemetry 
+
+## Dependencies
+
+
+
 # The OFT001 v1 Inertial navigation board 
 The OFT001 v1 Inertial navigation board captures navigational data, such as GPS positioning, 3D acceleration data, 3D Gyroscopic data, 3D Magnetic data, Barometric pressure, Temperature and Humidity. Those data are provided to the ESP32 processor card (and any other shield cards) through I2C and RS232. The data will be filtered, processed and transferred by the ESP32 card and the OFT System card FPGA. It is still to be seen if we can/will implement a high-performance Inertial navigation fuse fixed point Kalman filter in the FPGA, or if it is better done in SW?
 
@@ -125,15 +139,18 @@ Table 3: OFT001v1 I2C addressing
 | Current            | 30 mA  | 120 mA  | -        |
 | Power dissipation  | 100 mW | 400 mW  | -        |
 | Ambient temp       | -      | 85 degC | -40 degC |
+
 Table 4: OFT001v1 Operational conditions
 
-GPS antenna operational conditions:
-The built in GPS patch antenna provides the following characteristics (probably not really true with the limited ground plane applied!?):
+### GPS antenna operational conditions:
+The built in GPS patch antenna provides the following characteristics:
 
 
  
 
  
+Figure 7: OFT001v1 Built in L80-M39 path GPS antenna characteristics
+
 Following external GPS antenna characteristics applies:
 
 | Parameter            | Value          |
