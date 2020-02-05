@@ -4,7 +4,7 @@ The OFTv1P1 5 pcs prototype HW from PCBWay that came in just after Christmas are
 
 1/13 -20 : OFT001v1P1A Hardware received from manufacturing
 -----------------------------------------------------------
-5 Pc. of well packaged, well placed and well soldered boards was picked-up at DHL
+5 Pc. of well packaged, well placed and well soldered boards was picked-up at DHL today
 
 Nov -19 : OFT001v1P1A Hardware ordered for manufacturing at PCB-Way.
 --------------------------------------------------------------------
