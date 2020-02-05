@@ -6,7 +6,7 @@
 
 [License](https://github.com/jonasbjurel/open_telemetry_HW/wiki/Licences)
 
-[Disclaimers](blabla)
+[Disclaimers](https://github.com/jonasbjurel/open_telemetry_HW/wiki/Disclaimers)
 
 [OpenFly Telemetry system description](https://github.com/jonasbjurel/open_telemetry_HW/wiki/OpenFly-Telemetry-system-overview)
 
