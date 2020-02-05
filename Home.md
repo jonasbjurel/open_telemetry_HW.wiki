@@ -10,7 +10,7 @@ The official OpenFly Telemetry project(s) are all open source. The licensing may
 
 [License](blabla)
 
-[Hilights](blabla)
+[Hilights](https://github.com/jonasbjurel/open_telemetry_HW/wiki/News-and-releases)
 
 [OFT001 Intertial navigation system board](blabla)
 
