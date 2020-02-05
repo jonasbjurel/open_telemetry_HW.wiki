@@ -9,12 +9,20 @@
 The official OpenFly Telemetry project(s) are all open source. The licensing may vary from GPL 2, GPL 3, Apache, or Creative Commons. As with many other hardware projects – OpenFly Telemetry comes with the Creative Commons - CC BY 2.0 license.
 
 [License](blabla)
+
 [Hilights](blabla)
+
 [OFT001 Intertial navigation system](blabla)
+
 [HW Development environment](blabla)
+
 [BIST SW development environment](blabla)
+
 [Related application development](blabla)
+
 [Community](blabla)
+
 [Contributing](blabla)
+
 [Q&A](blabla)
 
