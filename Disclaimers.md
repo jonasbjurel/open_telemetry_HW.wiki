@@ -1,4 +1,4 @@
-# OpenFly Telemetry - Code of conduct
+# OpenFly Telemetry
 
 ![](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/logos/OpenFlyTelemetry%20-%20Scale.jpg)
 
