@@ -1,1 +1,2 @@
-Blabla
+# Disclaimers:
+The use of any HW, SW or instructions from the OpenFly Telemetry open source project, or any references to other art - is at your own risk. No warranties, or legal obligations shall be assumed from the creators – in any way. Flying model planes, drones or other remotely controlled vehicles always impose danger to the surroundings – make all necessary precautions to make sure that no one is in danger even in case the control of your model is lost for whatever reason.
