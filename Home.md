@@ -12,7 +12,7 @@
 
 [Hilights](https://github.com/jonasbjurel/open_telemetry_HW/wiki/News-and-releases)
 
-[OFT001 Intertial navigation system board](blabla)
+[OFT001 Intertial navigation system board](https://github.com/jonasbjurel/open_telemetry_HW/wiki/OFT001v1-Inertial-navigation-sensor-board)
 
 [HW Development environment](blabla)
 
