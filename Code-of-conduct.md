@@ -1,9 +1,10 @@
-# OpenFly Telemetry - Code of conduct
+# OpenFly Telemetry
 
 ![](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/logos/OpenFlyTelemetry%20-%20Scale.jpg)
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/16/CC-BY_icon.svg)
 
+# Code of conduct
 To follow the rules of conduct are essential to ensure good and fruitfull collaboration:
 * Be open: We invite anyone to participate in any aspect of our projects. Our community is open, and any responsibility can be carried by a contributor who demonstrates the required capacity and competence.
 * Be considerate: People use our work, and we depend on the work of others. Consider users and colleagues before taking action. For example, changes to code, infrastructure, policy, and documentation may negatively impact others.
