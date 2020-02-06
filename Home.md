@@ -4,6 +4,8 @@
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/16/CC-BY_icon.svg)
 
+# Contents:
+
 [License](https://github.com/jonasbjurel/open_telemetry_HW/wiki/Licences)
 
 [Disclaimers](https://github.com/jonasbjurel/open_telemetry_HW/wiki/Disclaimers)
