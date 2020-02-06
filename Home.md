@@ -16,14 +16,14 @@
 
 [HW Development environment](https://github.com/jonasbjurel/open_telemetry_HW/wiki/HW-Development-environment)
 
-[BIST SW development environment](blabla)
+[BIST SW development environment](https://github.com/jonasbjurel/open_telemetry_HW/wiki/BIST-SW-development-environment)
 
-[Related application development](blabla)
+[Related application development]()
 
-[Community](blabla)
+[Community]()
 
-[Contributing](blabla)
+[Contributing]()
 
-[Q&A](blabla)
+[Q&A]()
 
-[Issue reporting](blabla)
+[Issue reporting]()
