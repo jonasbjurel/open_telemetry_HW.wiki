@@ -14,7 +14,7 @@
 
 [OFT001 Intertial navigation system board](https://github.com/jonasbjurel/open_telemetry_HW/wiki/OFT001v1-Inertial-navigation-sensor-board)
 
-[HW Development environment](blabla)
+[HW Development environment](https://github.com/jonasbjurel/open_telemetry_HW/wiki/HW-Development-environment)
 
 [BIST SW development environment](blabla)
 
