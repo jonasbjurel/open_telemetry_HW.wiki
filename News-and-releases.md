@@ -1,6 +1,9 @@
+# OpenFly Telemetry
 ![](https://github.com/jonasbjurel/open_telemetry_HW/blob/master/pcb/logos/OpenFlyTelemetry%20-%20Scale.jpg)
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/16/CC-BY_icon.svg)
+
+# News and releases
 
 # 2/4 -20 : OFT001v1P1A Release candidate 1 (RC1) issued.
 -------------------------------------------------------
